@@ -4,7 +4,7 @@ const CONFIG = {
   host: 'barq.aternos.me',
   port: 25332,
   username: 'Marlowww',
-  version: '1.21.11',
+  version: '1.21.1',
   reconnectDelay: 3000,
 };
 
