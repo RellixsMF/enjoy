@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: minecraft-afk-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MC_HOST
+        value: your-server.aternos.me
+      - key: MC_PORT
+        value: 25565
+      - key: MC_USERNAME
+        value: BotNick
+      - key: MC_VERSION
+        value: 1.20.11
+      - key: RECONNECT_DELAY
+        value: 5000
+      - key: MOVE_INTERVAL
+        value: 3000
+      - key: PORT
+        value: 3000
